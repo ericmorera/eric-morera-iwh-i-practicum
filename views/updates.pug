@@ -1,0 +1,21 @@
+doctype html
+html(lang="en")
+    head
+        meta(charset="utf-8")
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        title= title
+        link(rel="stylesheet" href="/css/style.css")
+    body
+        main.practicum
+            h1 Add a workshop
+            a(href="/") Return to the homepage
+            if error
+                p(role="alert")= error
+            form(method="post" action="/update-cobj")
+                label(for="name") Name
+                input#name(type="text" name="name" value=values.name required)
+                label(for="topic") Topic
+                input#topic(type="text" name="topic" value=values.topic required)
+                label(for="duration_minutes") Duration (minutes)
+                input#duration_minutes(type="number" name="duration_minutes" min="1" step="1" value=values.duration_minutes required)
+                button(type="submit") Create workshop

@@ -4,13 +4,15 @@ This repository is for the Integrating With HubSpot I: Foundations course. This 
 
 To read the full directions, please go to the [practicum instructions](https://app.hubspot.com/academy/l/tracks/1092124/1093824/5493?language=en).
 
-**Put your HubSpot developer test account custom objects URL link here:** https://app.hubspot.com/contacts/l/objects/${custom-obj-number}/views/all/list
+OpenAI Codex implemented the Express routes and Pug templates and tested record creation in the developer test account.
+
+[View Talleres in the HubSpot developer test account](https://app.hubspot.com/contacts/52423762/objects/2-74382876/views/all/list)
 
 ___
 ## Tips:
 - Commit to your repository often. Even if you make small tweaks to your code, it’s best to be committing to your repository frequently.
 - The subject of the custom object is up to you. Feel free to get creative!
-- Please create a test account and include your private app access token in your repo.
+- Create a developer test account and store its private app access token locally in an ignored .env file.
 - Ensure you re-merge any working branches into the main branch.
 - DO NOT ADD YOUR PRIVATE APP TOKEN TO YOUR REPOSITORY. 
 

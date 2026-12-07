@@ -1,0 +1,26 @@
+doctype html
+html(lang="en")
+    head
+        meta(charset="utf-8")
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        title Workshops | Integrating With HubSpot I Practicum
+        link(rel="stylesheet" href="/css/style.css")
+    body
+        main.practicum
+            h1 Workshops
+            a(href="/update-cobj") Add to this table
+            if workshops.length
+                table
+                    thead
+                        tr
+                            th(scope="col") Name
+                            th(scope="col") Topic
+                            th(scope="col") Duration (minutes)
+                    tbody
+                        each workshop in workshops
+                            tr
+                                td= workshop.name
+                                td= workshop.topic
+                                td= workshop.duration_minutes
+            else
+                p No workshops yet.
